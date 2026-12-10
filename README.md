@@ -3,8 +3,8 @@
 A full-stack cloud cost intelligence dashboard and natural-language Text-to-SQL assistant inspired by modern FinOps workflows (AWS CUR-style billing analytics).
 
 ## Live Demo
-- **Frontend (Vercel):** <Your_Vercel_URL_Here>
-- **Backend API Docs (Render):** <Your_Render_URL_Here>/docs
+- **Frontend (Vercel):** <https://cloud-bill-analyzer-eta.vercel.app>
+- **Backend API Docs (Render):** <https://cloud-bill-analyzer.onrender.com/>/docs
 
 ## Key Features
 - **Executive Cost Overview:** Tracks 30-day cloud spend, period-over-period percentage change, and top cost-driving services.
