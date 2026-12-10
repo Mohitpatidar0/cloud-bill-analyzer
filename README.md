@@ -1,4 +1,4 @@
-# Cloud Bill Analyzer & AI Assistant
+# Cloud Bill Analyzer & AI FinOps Assistant
 
 A full-stack cloud cost intelligence dashboard and natural-language Text-to-SQL assistant inspired by modern FinOps workflows (AWS CUR-style billing analytics).
 
