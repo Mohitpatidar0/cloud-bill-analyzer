@@ -194,7 +194,7 @@ export default function App() {
               <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
               <XAxis dataKey="date" tick={{ fontSize: 12 }} minTickGap={30} />
               <YAxis tick={{ fontSize: 12 }} />
-              <Tooltip formatter={(val: number) => `$${val.toFixed(2)}`} />
+              <Tooltip formatter={(val: any) => `$${Number(val ?? 0).toFixed(2)}`} />
               <Line type="monotone" dataKey="cost" stroke="#2563eb" strokeWidth={2} dot={false} />
             </LineChart>
           </ResponsiveContainer>
@@ -211,7 +211,7 @@ export default function App() {
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
                 <XAxis type="number" tick={{ fontSize: 12 }} />
                 <YAxis dataKey="service" type="category" width={110} tick={{ fontSize: 11 }} />
-                <Tooltip formatter={(val: number) => `$${val.toFixed(2)}`} />
+                <Tooltip formatter={(val: any) => `$${Number(val ?? 0).toFixed(2)}`} />
                 <Bar dataKey="cost" fill="#3b82f6" radius={[0, 4, 4, 0]} />
               </BarChart>
             </ResponsiveContainer>
@@ -226,7 +226,7 @@ export default function App() {
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
                 <XAxis dataKey="team" tick={{ fontSize: 12 }} />
                 <YAxis tick={{ fontSize: 12 }} />
-                <Tooltip formatter={(val: number) => `$${val.toFixed(2)}`} />
+                <Tooltip formatter={(val: any) => `$${Number(val ?? 0).toFixed(2)}`} />
                 <Bar dataKey="cost" fill="#10b981" radius={[4, 4, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
